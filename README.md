@@ -1,4 +1,4 @@
-# 🤖 WallWhisperer — Autonomous Maze-Solving Robot
+# Autonomous Maze-Solving Robot
 
 > A ROS 2 + Gazebo simulation of a differential-drive robot that autonomously navigates a custom maze using the **right-hand rule** wall-following algorithm — no map, no GPS, no prior knowledge required.
 
